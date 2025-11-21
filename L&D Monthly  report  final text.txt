@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Learning & Development Dashboard</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --bg:#0072CE;
+    --panel: rgba(255,255,255,0.04);
+    --glass-border: rgba(255,255,255,0.06);
+    --accent: #00e6ff;
+    --muted: #b9c2cc;
+    --card-bg: linear-gradient(135deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+    --radius: 18px;
+  }
+
+  *{box-sizing: border-box}
+  body{
+    margin:0;
+    font-family: "Inter", sans-serif;
+    background: var(--bg);
+    color:#e6eef6;
+  }
+
+  .topbar{
+    position:sticky;top:0;z-index:999;
+    padding:14px 22px;
+    display:flex;align-items:center;gap:16px;
+    background:rgba(0,0,0,0.55);backdrop-filter:blur(10px);
+    border-bottom:1px solid rgba(255,255,255,0.05);
+  }
+  .logo{
+    width:42px;height:42px;border-radius:12px;
+    background:#003644;color:var(--accent);display:flex;
+    align-items:center;justify-content:center;font-weight:700;
+  }
+  .title{font-size:16px;font-weight:700}
+  .nav{display:flex;gap:12px;margin-left:20px;flex-wrap:wrap}
+  .nav a{
+    color:var(--muted);text-decoration:none;padding:8px 12px;
+    border-radius:10px;font-weight:600;font-size:14px;
+  }
+  .nav a:hover{color:#fff;text-shadow:0 0 8px var(--accent)}
+
+  /* Layout */
+  .container{max-width:1200px;margin:30px auto;padding:0 22px;}
+  .section{
+    background: var(--panel);border:1px solid var(--glass-border);
+    border-radius:18px;padding:26px;margin-bottom:26px;
+  }
+  .section h2{margin:0 0 12px 0;font-size:20px;font-weight:700}
+  .desc{color:var(--muted);font-size:14px;margin-bottom:18px;line-height:1.6}
+
+  .cards{display:flex;flex-wrap:wrap;gap:14px}
+  .card{
+    background:var(--card-bg);
+    border:1px solid rgba(255,255,255,0.06);
+    border-radius:14px;padding:18px;min-width:160px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.35);
+  }
+  .num{
+    font-size:28px;font-weight:800;color:var(--accent);
+    text-shadow:0 0 8px var(--accent);
+  }
+  .txt{font-size:13px;font-weight:700;color:var(--muted);margin-top:6px}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION BAR -->
+<div class="topbar">
+  <div class="title">Learning & Development Dashboard</div>
+
+  <nav class="nav">
+    <a href="#pfa" target="_blank">PFA Regulatory Mandatory</a>
+    <a href="#doc" target="_blank">Documentation</a>
+    <a href="#tech" target="_blank">Technical</a>
+    <a href="#overseas" target="_blank">Overseas</a>
+    <a href="#local" target="_blank">Local Event</a>
+    <a href="#schools" target="_blank">Schools</a>
+    <a href="#travel" target="_blank">Travel</a>
+  </nav>
+</div>
+
+<div class="container">
+
+<!-- ========================================================= -->
+<!-- 1. PFA THE REGULATORY MANDATORY TRAINING -->
+<!-- ========================================================= -->
+<section class="section" id="pfa">
+  <h2>PFA THE REGULATORY MANDATORY TRAINING</h2>
+
+  <div class="desc">
+    <!-- ✨ EDIT YOUR SUMMARY HERE -->
+In October 2025, the Regulatory Mandatory Training at MACL focused on ensuring staff received essential  training in safety, operations, and regulatory compliance. This training aimed to strengthen the workforce’s skills and meet industry standards, reinforcing MACL's commitment to safety and operational efficiency.
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <div class="num" data-target="1953">0</div>
+      <div class="txt">Total Trainees</div>
+    </div>
+
+    <div class="card">
+      <div class="num" data-target="1940">0</div>
+      <div class="txt">MACL Trainees</div>
+    </div>
+
+    <div class="card">
+      <div class="num" data-target="15">0</div>
+      <div class="txt">External Trainees</div>
+    </div>
+
+    <div class="card">
+      <div class="num" data-target="17000">0</div>
+      <div class="txt">Total Duration</div>
+    </div>
+
+    <div class="card">
+      <div class="num" data-target="1980">0</div>
+      <div class="txt">Total Hours</div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================================================= -->
+<!-- 2. DOCUMENTATION UNIT -->
+<!-- ========================================================= -->
+<section class="section" id="doc">
+  <h2>DOCUMENTATION UNIT</h2>
+
+  <div class="desc">
+    <!-- ✨ EDIT YOUR SUMMARY HERE -->
+    The Documentation unit conducted a comprehensive review of all training programs and the overall Learning and Development process. The audits identified areas for improvement, helping to enhance training effectiveness and ensure alignment with industry standards and compliance requirements. This ongoing audit process supports continuous improvement within the organization.
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <div class="num" data-target="25">0</div>
+      <div class="txt">Total Findings</div>
+    </div>
+
+    <div class="card">
+      <div class="num" data-target="17">0</div>
+      <div class="txt">Open Findings</div>
+    </div>
+
+    <div class="card">
+      <div class="num" data-target="08">0</div>
+      <div class="txt">Closed Findings</div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================================================= -->
+<!-- 3. TECHNICAL UNIT -->
+<!-- ========================================================= -->
+<section class="section" id="tech">
+  <h2>TECHNICAL UNIT </h2>
+
+  <div class="desc">
+    <!-- ✨ EDIT YOUR SUMMARY HERE -->
+   The Technical Unit organized training to improve staff technical skills, focusing on enhancing their expertise in key areas. These sessions aimed to equip employees with the necessary knowledge and abilities to meet the demands of their roles and support the organization’s technical needs. The training contributed to overall staff development and readiness.
+  </div>
+
+  <div class="cards">
+    <div class="card"><div class="num" data-target="91">0</div><div class="txt">Total Trainees</div></div>
+    <div class="card"><div class="num" data-target="96">0</div><div class="txt">MACL Trainees</div></div>
+    <div class="card"><div class="num" data-target="96">0</div><div class="txt">External Trainees</div></div>
+    <div class="card"><div class="num" data-target="3196">0</div><div class="txt">Total Duration</div></div>
+    <div class="card"><div class="num" data-target="643">0</div><div class="txt">Total Hours</div></div>
+  </div>
+</section>
+
+<!-- ========================================================= -->
+<!-- 4. OVERSEAS -->
+<!-- ========================================================= -->
+<section class="section" id="overseas">
+  <h2>OVERSEAS</h2>
+
+  <div class="desc">
+    <!-- ✨ EDIT YOUR SUMMARY HERE -->
+    Overseas training sessions were organized to provide staff with valuable exposure to global best practices and industry standards. These opportunities allowed employees to gain advanced skills and knowledge that are essential for their roles, fostering professional growth and ensuring the organization stays competitive in the international arena.
+  </div>
+
+  <div class="cards">
+    <div class="card"><div class="num" data-target="0">0</div><div class="txt">No. of Overseas Events</div></div>
+  </div>
+</section>
+
+<!-- ========================================================= -->
+<!-- 5. LOCAL EVENT -->
+<!-- ========================================================= -->
+<section class="section" id="local">
+  <h2>LOCAL EVENT</h2>
+
+  <div class="desc">
+    <!-- ✨ EDIT YOUR SUMMARY HERE -->
+   Local training events were conducted to further develop employees' skills and knowledge within the organization. These sessions focused on enhancing capabilities in specific areas, ensuring staff stay updated with industry trends and best practices. The events provided valuable opportunities for professional growth and team development within the local context.
+  </div>
+
+  <div class="cards">
+    <div class="card"><div class="num" data-target="2000">0</div><div class="txt">No. of Local Events</div></div>
+  </div>
+</section>
+
+<!-- ========================================================= -->
+<!-- 6. SCHOOLS TOUR -->
+<!-- ========================================================= -->
+<section class="section" id="schools Tour">
+  <h2>SCHOOLS TOUR</h2>
+
+  <div class="desc">
+    <!-- ✨ EDIT YOUR SUMMARY HERE -->
+   A school tour was organized to engage students and raise awareness about the aviation industry. The visit aimed to inspire young minds by showcasing career opportunities and providing insights into the field of aviation, fostering interest and encouraging future generations to explore potential careers in the industry.
+  </div>
+
+  <div class="cards">
+    <div class="card"><div class="num" data-target="01">0</div><div class="txt">No. of Schools</div></div>
+    <div class="card"><div class="num" data-target="114">0</div><div class="txt">No. of Students</div></div>
+  </div>
+</section>
+
+<!-- ========================================================= -->
+<!-- 7. TRAVEL UNIT  -->
+<!-- ========================================================= -->
+<section class="section" id="travel">
+  <h2>TRAVEL UNIT</h2>
+
+  <div class="desc">
+    <!-- ✨ EDIT YOUR SUMMARY HERE -->
+   The Travel Unit managed and coordinated staff travel for training and development opportunities. This included organizing overseas trips to enhance skills and exposure to global best practices. The unit ensured seamless travel arrangements, supporting employees in their professional growth and contributing to the overall success of the organization’s training initiatives.
+  </div>
+
+  <div class="cards">
+    <div class="card"><div class="num" data-target="120">0</div><div class="txt">Total Travels</div></div>
+    <div class="card"><div class="num" data-target="200">0</div><div class="txt">Total Days</div></div>
+    <div class="card"><div class="num" data-target="563">0</div><div class="txt">Total Participants</div></div>
+  </div>
+</section>
+
+</div>
+
+<!-- COUNTER SCRIPT -->
+<script>
+function animateValue(el, targetStr, duration=900){
+  let target = parseFloat(targetStr);
+  const decimals = targetStr.includes('.') ? targetStr.split('.')[1].length : 0;
+  let start = 0;
+  const startTime = performance.now();
+
+  function step(now){
+    const progress = Math.min((now - startTime)/duration, 1);
+    const eased = 1 - Math.pow(1-progress, 3);
+    const current = start + (target - start)*eased;
+
+    el.textContent = decimals ? current.toFixed(decimals) : Math.round(current);
+
+    if(progress < 1){ requestAnimationFrame(step);}
+    else{ el.textContent = decimals ? target.toFixed(decimals) : target; }
+  }
+  requestAnimationFrame(step);
+}
+
+const nums = document.querySelectorAll('[data-target]');
+const obs = new IntersectionObserver((entries)=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){
+      animateValue(entry.target, entry.target.dataset.target);
+      obs.unobserve(entry.target);
+    }
+  })
+},{threshold:0.5});
+
+nums.forEach(el=>obs.observe(el));
+</script>
+
+</body>
+</html>
